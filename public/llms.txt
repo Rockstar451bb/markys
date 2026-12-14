@@ -36,5 +36,5 @@ New York City (all five boroughs), Long Island, White Plains and the wider Westc
 
 ## Optional
 
-- [Web page](https://rockstar451bb.github.io/markys/)
-- [Sitemap](https://rockstar451bb.github.io/markys/sitemap.xml)
+- [Web page](https://markysmoving.github.io/)
+- [Sitemap](https://markysmoving.github.io/sitemap.xml)

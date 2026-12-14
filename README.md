@@ -1,6 +1,6 @@
 # Marky's Moving
 
-The site is a React/Vite frontend with serverless API routes in `api/`. This repository publishes the static site to GitHub Pages at `https://rockstar451bb.github.io/markys/`. The exact `markysmoving.github.io` hostname requires a repository owned by a GitHub account or organization named `markysmoving`. A custom `.com` domain is not free.
+The site is a React/Vite frontend with serverless API routes in `api/`. The root GitHub Pages site is `https://markysmoving.github.io/`. A custom `.com` domain is not free.
 
 ## Deploy
 
