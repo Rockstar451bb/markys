@@ -30,7 +30,7 @@ export default function Hero({ site, contact }: Props) {
     <section id="top" className="relative overflow-hidden bg-ink-950 text-bone-50">
       <div className="absolute inset-0">
         <img
-          src="/images/hero-nyc-move.jpg"
+          src={`${import.meta.env.BASE_URL}images/hero-nyc-move.jpg`}
           alt="Moving truck on a New York City street"
           className="h-full w-full object-cover opacity-25"
         />

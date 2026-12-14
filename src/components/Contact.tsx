@@ -122,8 +122,12 @@ export default function Contact({ contact, brand, urgency }: Props) {
       let uploaded = '';
       if (videoFile) {
         setUploading(true);
-        uploaded = await uploadVideo(videoFile);
-        setVideoUrl(uploaded);
+        try {
+          uploaded = await uploadVideo(videoFile);
+          setVideoUrl(uploaded);
+        } catch {
+          uploaded = '';
+        }
         setUploading(false);
       }
 
@@ -134,24 +138,28 @@ export default function Contact({ contact, brand, urgency }: Props) {
       if (popup) popup.location.href = target;
       else window.open(target, '_blank');
 
-      await apiSend<Lead>('/api/leads', 'POST', {
-        kind: 'quote',
-        name: name.trim(),
-        phone: phone.trim() || null,
-        email: email.trim() || null,
-        from_area: pickup.trim(),
-        to_area: dropoff.trim(),
-        move_date: moveDate.trim(),
-        move_size: bedrooms,
-        details: [
-          third.trim() ? `Third address: ${third.trim()}` : null,
-          floors.trim() ? `Floors / elevator: ${floors.trim()}` : null,
-          uploaded ? `Video: ${uploaded}` : null,
-        ]
-          .filter(Boolean)
-          .join(' | ') || null,
-        extras: [],
-      });
+      try {
+        await apiSend<Lead>('/api/leads', 'POST', {
+          kind: 'quote',
+          name: name.trim(),
+          phone: phone.trim() || null,
+          email: email.trim() || null,
+          from_area: pickup.trim(),
+          to_area: dropoff.trim(),
+          move_date: moveDate.trim(),
+          move_size: bedrooms,
+          details: [
+            third.trim() ? `Third address: ${third.trim()}` : null,
+            floors.trim() ? `Floors / elevator: ${floors.trim()}` : null,
+            uploaded ? `Video: ${uploaded}` : null,
+          ]
+            .filter(Boolean)
+            .join(' | ') || null,
+          extras: [],
+        });
+      } catch {
+        // Static hosting sends the request directly through the selected messaging app.
+      }
       setSent(true);
     } catch (err) {
       if (popup) popup.close();
