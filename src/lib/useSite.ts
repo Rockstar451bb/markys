@@ -3,11 +3,11 @@ import { apiGet } from './api';
 import type { Band, SiteData } from './types';
 
 const BASE_TRUCK_RATES = [
-  { truck_size: '10ft Cargo Van', price_low: 390, price_high: 545, movers: 2, hours: 3 },
-  { truck_size: '14ft Truck', price_low: 650, price_high: 900, movers: 2, hours: 4 },
-  { truck_size: '16ft Truck', price_low: 775, price_high: 1075, movers: 3, hours: 4 },
-  { truck_size: '20ft Truck', price_low: 1025, price_high: 1425, movers: 3, hours: 5 },
-  { truck_size: '26ft Truck', price_low: 1395, price_high: 1965, movers: 4, hours: 6 },
+  { truck_size: '10ft Cargo Van', price_low: 450, price_high: 650, movers: 2, hours: 3 },
+  { truck_size: '14ft Truck', price_low: 700, price_high: 950, movers: 2, hours: 4 },
+  { truck_size: '16ft Truck', price_low: 900, price_high: 1200, movers: 3, hours: 4 },
+  { truck_size: '20ft Truck', price_low: 1200, price_high: 1600, movers: 3, hours: 5 },
+  { truck_size: '26ft Truck', price_low: 1500, price_high: 2100, movers: 4, hours: 6 },
 ];
 
 const MILEAGE_TIERS = [
@@ -65,7 +65,7 @@ function isSiteData(value: unknown): value is SiteData {
     return false;
   }
 
-  const data = value as Record<string, unknown>;
+  const data = value as Record<string, unknown>; 
 
   return [
     'settings',
@@ -82,7 +82,7 @@ function isSiteData(value: unknown): value is SiteData {
 export function useSite() {
   const [data, setData] = useState<SiteData | null>(null);
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const [error, setError] = useState(true);
 
   const load = useCallback(async () => {
     setLoading(true);

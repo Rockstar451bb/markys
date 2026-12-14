@@ -22,8 +22,8 @@ export default function RateTable({ bands, bigNameNote }: Props) {
             </h2>
           </div>
           <p className="max-w-sm text-sm leading-relaxed text-ink-600">
-            Compare planning estimates by truck size and one-way mileage. A licensed carrier confirms your
-            actual quote based on the move date, inventory, access, and requested services.
+            Compare market-based planning estimates by truck size and one-way mileage. A licensed carrier confirms
+            your actual quote based on the move date, inventory, access, and requested services.
           </p>
         </div>
 
@@ -90,9 +90,9 @@ export default function RateTable({ bands, bigNameNote }: Props) {
 
         <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-xs leading-relaxed text-ink-400">
-            Planning estimates interpolate the supplied 10ft and 26ft rates for other truck sizes, then apply
-            mileage factors of 1.00x, 1.12x, 1.25x, and 1.50x. They are not competitor quotes or guaranteed
-            prices; routes over 50 miles need a route-specific quote.
+            Market-based planning ranges cover each listed truck size and apply mileage factors of 1.00x,
+            1.12x, 1.25x, and 1.50x. They are not competitor quotes or guaranteed prices; routes over
+            50 miles need a route-specific quote.
           </p>
           <a
             href="#contact"
