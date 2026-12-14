@@ -1,0 +1,16 @@
+{
+  "name": "Marky's Moving",
+  "short_name": "Marky's Moving",
+  "description": "Most affordable moving rates in NYC, Long Island and White Plains.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08090C",
+  "theme_color": "#FFC400",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
