@@ -20,7 +20,7 @@ export default function Footer({ contact, brand }: Props) {
                 <Truck className="h-5 w-5" strokeWidth={2.4} />
               </span>
               <span className="display text-xl">
-                {brand.split(' ')[0]}
+                {brand.split(' ')[0]}{' '}
                 <span className="text-signal">{brand.split(' ').slice(1).join(' ')}</span>
               </span>
             </div>

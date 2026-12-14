@@ -104,7 +104,7 @@ export default function OwnerLogin({ onSuccess, showBackLink = true }: Props) {
           </div>
           <button
             type="button"
-            onClick={() => signInWithGoogle('HaulRate NYC')}
+            onClick={() => signInWithGoogle('Markys Moving NYC')}
             className="inline-flex w-full items-center justify-center gap-2 rounded-md border border-white/15 px-5 py-3.5 text-xs font-bold uppercase tracking-[0.16em] text-bone-50 transition hover:border-signal hover:text-signal"
           >
             Sign in with Google
@@ -113,8 +113,7 @@ export default function OwnerLogin({ onSuccess, showBackLink = true }: Props) {
       )}
 
       <p className="mt-6 rounded-md border border-white/10 bg-ink-950/60 px-4 py-3 text-xs leading-relaxed text-ink-400">
-        Demo owner login: <span className="font-semibold text-bone-50">owner@markysmoving.com</span> /{' '}
-        <span className="font-semibold text-bone-50">haulrate2024</span>
+        Owner sign-in requires a configured authentication service.
       </p>
     </div>
   );

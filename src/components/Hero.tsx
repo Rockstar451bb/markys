@@ -2,7 +2,6 @@ import { motion } from 'framer-motion';
 import { ArrowRight, ShieldCheck, Clock3, BadgeDollarSign } from 'lucide-react';
 import type { SiteData } from '../lib/types';
 import type { Contact } from '../lib/contact';
-import { money } from '../lib/format';
 import { settingValue } from '../lib/rates';
 
 type Props = {
@@ -12,19 +11,12 @@ type Props = {
 
 export default function Hero({ site, contact }: Props) {
   const network = settingValue(site, 'network_size', '100+');
-  const coverage = settingValue(site, 'coverage_note', 'Most affordable moving rates in NYC, Long Island and White Plains');
   const riskReversal = settingValue(
     site,
     'risk_reversal',
     'If the lowest quote is not right, I keep shopping for more options.',
   );
   const proof = settingValue(site, 'proof_rating', '4.9/5 from 120+ NYC moves');
-
-  const anchorBand =
-    site.bands.find((b) => b.distance_tier === 'Under 15 miles' && b.truck_size === '16ft Truck') ||
-    site.bands[0];
-  const marketLow = anchorBand ? Math.round(Number(anchorBand.price_low) * 1.18) : 0;
-  const marketHigh = anchorBand ? Math.round(Number(anchorBand.price_high) * 1.27) : 0;
 
   return (
     <section id="top" className="relative overflow-hidden bg-ink-950 text-bone-50">
@@ -60,9 +52,7 @@ export default function Hero({ site, contact }: Props) {
             >
               NYC moving rates,
               <br />
-              narrowed down to the
-              <br />
-              <span className="text-signal">most affordable.</span>
+              <span className="text-signal">priced with clarity.</span>
             </motion.h1>
 
             <motion.p
@@ -71,8 +61,8 @@ export default function Hero({ site, contact }: Props) {
               transition={{ duration: 0.55, delay: 0.12 }}
               className="mt-7 max-w-xl text-base leading-relaxed text-ink-200 sm:text-lg"
             >
-              I have a network of licensed carriers across New York City, Long Island and White Plains, so I
-              can compare real quotes and find you the most affordable rate for your move.
+              I compare quotes from licensed carriers across New York City, Long Island and White Plains so
+              you can choose a mover with clear pricing for your move.
             </motion.p>
 
             <motion.div
@@ -95,23 +85,6 @@ export default function Hero({ site, contact }: Props) {
               </a>
             </motion.div>
 
-            {anchorBand && (
-              <motion.p
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ duration: 0.6, delay: 0.24 }}
-                className="mt-6 max-w-xl border-l-2 border-signal pl-4 text-sm leading-relaxed text-ink-200"
-              >
-                Brooklyn to Manhattan, 2-bed:{' '}
-                <span className="font-bold text-bone-50">
-                  {money(anchorBand.price_low)}&ndash;{money(anchorBand.price_high)}
-                </span>{' '}
-                <span className="text-ink-400">
-                  &middot; typical first quote {money(marketLow)}&ndash;{money(marketHigh)}
-                </span>
-              </motion.p>
-            )}
-
             <motion.ul
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
@@ -125,7 +98,7 @@ export default function Hero({ site, contact }: Props) {
                 <Clock3 className="h-4 w-4 text-mint" /> {contact.responseTime}
               </li>
               <li className="flex items-center gap-2">
-                <BadgeDollarSign className="h-4 w-4 text-mint" /> Most affordable rates
+                <BadgeDollarSign className="h-4 w-4 text-mint" /> Clear, upfront rates
               </li>
             </motion.ul>
 
@@ -147,7 +120,7 @@ export default function Hero({ site, contact }: Props) {
               <ul className="mt-6 space-y-4 border-t border-white/10 pt-5">
                 {[
                   `${network} licensed carriers in my network`,
-                  'Real all-in quotes, no teaser rates or surprise fees',
+                  'Estimate ranges by truck size and mileage',
                   'You talk to the mover directly, no call centre in between',
                   'Telegram, WhatsApp, text or email - whichever you use',
                   riskReversal,

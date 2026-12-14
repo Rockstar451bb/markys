@@ -446,7 +446,7 @@ export default function Owner() {
                 Save changes
               </button>
               <p className="mt-3 text-[11px] leading-relaxed text-ink-600">
-                Current site brand: {site?.settings.find((s) => s.key === 'brand_name')?.value || 'HaulRate NYC'}
+                Current site brand: {site?.settings.find((s) => s.key === 'brand_name')?.value || 'Markys Moving NYC'}
               </p>
             </form>
           </div>

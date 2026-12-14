@@ -18,12 +18,12 @@ export default function RateTable({ bands, bigNameNote }: Props) {
           <div>
             <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-flame">Rate card</p>
             <h2 className="display mt-3 text-[clamp(2.2rem,5.4vw,3.4rem)] text-ink-950">
-              What the market is charging
+              Rates by truck size &amp; mileage
             </h2>
           </div>
           <p className="max-w-sm text-sm leading-relaxed text-ink-600">
-            Ranges from completed moves this quarter for a standard 2-bedroom, no-stairs, mid-week load.
-            Same truck, same crew, lower number.
+            Compare planning estimates by truck size and one-way mileage. A licensed carrier confirms your
+            actual quote based on the move date, inventory, access, and requested services.
           </p>
         </div>
 
@@ -34,7 +34,7 @@ export default function RateTable({ bands, bigNameNote }: Props) {
           transition={{ duration: 0.45 }}
           className="mt-10 overflow-x-auto rounded-lg border border-ink-900/10 bg-white"
         >
-          <table className="w-full min-w-[720px] border-collapse text-left">
+          <table className="w-full min-w-[960px] border-collapse text-left">
             <thead>
               <tr className="border-b border-ink-900/10 bg-ink-950 text-bone-50">
                 <th className="px-5 py-4 text-[11px] font-bold uppercase tracking-[0.18em]">Truck</th>
@@ -90,8 +90,9 @@ export default function RateTable({ bands, bigNameNote }: Props) {
 
         <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-xs leading-relaxed text-ink-400">
-            Stairs, packing, storage, oversized items and peak dates move the final number. Send me the move
-            and I will price it exactly.
+            Planning estimates interpolate the supplied 10ft and 26ft rates for other truck sizes, then apply
+            mileage factors of 1.00x, 1.12x, 1.25x, and 1.50x. They are not competitor quotes or guaranteed
+            prices; routes over 50 miles need a route-specific quote.
           </p>
           <a
             href="#contact"

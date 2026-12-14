@@ -18,7 +18,7 @@ function buildGoogleUrl(appName: string) {
   )}&response_type=code&scope=openid%20email%20profile&prompt=select_account&state=${encodeURIComponent(state)}`;
 }
 
-export function signInWithGoogle(appName = 'HaulRate NYC') {
+export function signInWithGoogle(appName = 'Markys Moving NYC') {
   const client = supabase;
   if (!client) return;
 

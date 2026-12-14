@@ -26,15 +26,15 @@ export const BOROUGHS = [
 export function tierFor(from: string, to: string): string {
   const a = (from || '').trim();
   const b = (to || '').trim();
-  if (!a || !b) return 'Local (under 10 mi)';
-  if (a === b) return 'Local (under 10 mi)';
+  if (!a || !b) return '0-15 miles';
+  if (a === b) return '0-15 miles';
   const set = new Set([a, b]);
-  if (set.has('New Jersey')) return '15-25 miles';
-  if (set.has('Boston') || set.has('Philadelphia') || set.has('Upstate NY')) return '50+ miles';
-  if (set.has('Westchester')) return '25-50 miles';
-  if (set.has('Manhattan')) return 'Under 15 miles';
-  if (set.has('Long Island') || set.has('Staten Island')) return '15-25 miles';
-  return '15-25 miles';
+  if (set.has('New Jersey')) return '16-25 miles';
+  if (set.has('Boston') || set.has('Philadelphia') || set.has('Upstate NY')) return '51+ miles';
+  if (set.has('Westchester')) return '26-50 miles';
+  if (set.has('Manhattan')) return '0-15 miles';
+  if (set.has('Long Island') || set.has('Staten Island')) return '16-25 miles';
+  return '16-25 miles';
 }
 
 export function findBand(bands: Band[], tier: string, truckSize: string): Band | undefined {

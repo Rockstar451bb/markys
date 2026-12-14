@@ -26,17 +26,17 @@ export type Contact = {
 export function contactFrom(site: SiteData | null): Contact {
   const telegram = settingValue(site, 'telegram', '+19179440184');
   const whatsapp = settingValue(site, 'whatsapp', '19179440184');
-  const email = settingValue(site, 'email', 'quotes@markysmoving.com');
+  const email = settingValue(site, 'email', 'markysmoving@gmail.com');
   const phone = settingValue(site, 'phone_display', '(917) 944-0184');
   const hours = settingValue(site, 'service_hours', 'Mon-Sat, 7am - 9pm');
   const responseTime = settingValue(site, 'response_time', 'Replies in under 15 minutes');
   const city = settingValue(site, 'city', 'New York, NY');
-  const brand = settingValue(site, 'brand_name', "Marky's Moving");
+  const brand = settingValue(site, 'brand_name', 'Markys Moving NYC');
   const quoteSubject = `${brand} moving quote`;
   const telegramDigits = (telegram || '').replace(/\D/g, '');
   const whatsappDigits = (whatsapp || '').replace(/\D/g, '');
   const telegramDisplay = telegramDigits.length >= 8 ? phone : telegram || phone;
-  const emailDisplay = email.includes('@') ? email.split('@')[1] : email;
+  const emailDisplay = email;
 
   return {
     telegram,

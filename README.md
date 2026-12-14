@@ -1,4 +1,4 @@
-# Marky's Moving
+# Markys Moving NYC
 
 The site is a React/Vite frontend with serverless API routes in `api/`. The root GitHub Pages site is `https://markysmoving.github.io/`. A custom `.com` domain is not free.
 

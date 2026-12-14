@@ -1,11 +1,11 @@
-# Marky's Moving
+# Markys Moving NYC
 
-> Moving rate service for New York City, Long Island and White Plains. I have a network of 100+ licensed carriers, so I can compare real quotes and find you the most affordable rate for your move. You talk to the mover directly.
+> Moving rate service for New York City, Long Island and White Plains. Compare quotes from a network of 100+ licensed carriers and talk to the mover directly.
 
 ## What this site offers
 
-- A rate card with real moving prices by truck size (10ft cargo van, 14ft, 16ft, 20ft, 26ft truck) and by distance tier (inside one borough, under 15 miles, 15-25 miles, 25-50 miles, 50+ miles).
-- Honest comparison notes: big-name movers such as Dumbo Moving and Piece of Cake Moving typically run 25-40% higher for the same move.
+- A rate card with planning estimates by truck size (10ft cargo van, 14ft, 16ft, 20ft, 26ft truck) and one-way distance tier (0-15, 16-25, 26-50, 51+ miles).
+- Estimates use the supplied 10ft and 26ft sample rates, with interpolated truck sizes and mileage adjustments. They are not competitor quotes or guaranteed prices; a licensed carrier confirms the final quote.
 - A move details form that opens the visitor's Telegram, WhatsApp or Messages app with the request already written out.
 - Optional video upload so a broker can see the space before quoting.
 
@@ -26,7 +26,7 @@ The price goes up if the move needs moving blankets, boxes, or fragile or bulky 
 - Phone / text / WhatsApp: (917) 944-0184
 - Telegram: https://t.me/+19179440184
 - WhatsApp: https://wa.me/19179440184
-- Email: markysmoving.com
+- Email: markysmoving@gmail.com
 - Hours: Mon-Sun, 7am - 9pm
 - Based in New York, NY
 

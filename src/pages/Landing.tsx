@@ -15,7 +15,7 @@ import MobileCtaBar from '../components/MobileCtaBar';
 export default function Landing() {
   const { data, loading, error, reload } = useSite();
   const contact = useMemo(() => contactFrom(data), [data]);
-  const brand = settingValue(data, 'brand_name', "Marky's Moving");
+  const brand = settingValue(data, 'brand_name', 'Markys Moving NYC');
   const bigNameNote = settingValue(data, 'big_name_note');
   const proof = settingValue(data, 'proof_rating', '4.9/5 from 120+ NYC moves');
   const urgency = settingValue(
