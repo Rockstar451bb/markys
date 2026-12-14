@@ -1,14 +1,12 @@
 # Marky's Moving
 
-The site is a React/Vite frontend with serverless API routes in `api/`. Deploy it on Vercel to get a free `*.vercel.app` address. A custom `.com` domain is not free.
+The site is a React/Vite frontend with serverless API routes in `api/`. This repository publishes the static site to GitHub Pages at `https://rockstar451bb.github.io/markys/`. The exact `markysmoving.github.io` hostname requires a repository owned by a GitHub account or organization named `markysmoving`. A custom `.com` domain is not free.
 
 ## Deploy
 
-1. Sign in to [Vercel](https://vercel.com/) with GitHub and import `Rockstar451bb/website`.
-2. Name the Vercel project `markys-moving` if that name is available. Vercel will assign its free `vercel.app` address.
-3. Add the environment variables below in the Vercel project settings, then redeploy.
+GitHub Actions builds and publishes the static site from the `main` branch.
 
-Vercel uses `npm run build`, serves the `dist` output, and runs files in `api/` as serverless functions. `vercel.json` sends client-side routes to `index.html`.
+The Vercel configuration is retained for deployments that need serverless API routes.
 
 ## Required backend setup
 
