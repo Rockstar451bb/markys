@@ -65,7 +65,7 @@ function isSiteData(value: unknown): value is SiteData {
     return false;
   }
 
-  const data = value as Record<string, unknown>; 
+  const data = value as Record<string, unknown>;
 
   return [
     'settings',
@@ -82,7 +82,7 @@ function isSiteData(value: unknown): value is SiteData {
 export function useSite() {
   const [data, setData] = useState<SiteData | null>(null);
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState(true);
+  const [error, setError] = useState<string | null>(null);
 
   const load = useCallback(async () => {
     setLoading(true);
