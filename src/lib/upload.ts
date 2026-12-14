@@ -29,6 +29,10 @@ function toBase64(file: File): Promise<string> {
  * Uses a server signed upload URL so large files never pass through the API body.
  */
 export async function uploadVideo(file: File): Promise<string> {
+  if (!supabase) {
+    throw new Error('Video uploads are unavailable.');
+  }
+
   if (file.size > MAX_BYTES) {
     throw new Error('That video is over 50 MB. Send me a link instead and I will watch it.');
   }

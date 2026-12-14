@@ -237,7 +237,7 @@ export default function Owner() {
             </button>
             <button
               type="button"
-              onClick={() => supabase.auth.signOut()}
+              onClick={() => supabase?.auth.signOut()}
               className="inline-flex items-center gap-2 rounded-md bg-flame px-4 py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-ink-950 transition hover:bg-white"
             >
               <LogOut className="h-3.5 w-3.5" /> Sign out

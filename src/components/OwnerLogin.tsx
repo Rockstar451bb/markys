@@ -19,6 +19,10 @@ export default function OwnerLogin({ onSuccess, showBackLink = true }: Props) {
   const signIn = async (e: FormEvent) => {
     e.preventDefault();
     setError(null);
+    if (!supabase) {
+      setError('Owner sign-in is unavailable.');
+      return;
+    }
     if (!email.trim() || !password) {
       setError('Enter your email and password.');
       return;

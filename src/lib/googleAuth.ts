@@ -3,7 +3,7 @@ import supabase from './supabase';
 const isMobile = () => /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
 
 export const googleEnabled = Boolean(
-  import.meta.env.VITE_GOOGLE_CLIENT_ID && import.meta.env.VITE_GOOGLE_AUTH_PROXY,
+  supabase && import.meta.env.VITE_GOOGLE_CLIENT_ID && import.meta.env.VITE_GOOGLE_AUTH_PROXY,
 );
 
 function buildGoogleUrl(appName: string) {
@@ -19,6 +19,9 @@ function buildGoogleUrl(appName: string) {
 }
 
 export function signInWithGoogle(appName = 'HaulRate NYC') {
+  const client = supabase;
+  if (!client) return;
+
   const url = buildGoogleUrl(appName);
   if (!url) {
     console.warn('[google-auth] Missing VITE_GOOGLE_CLIENT_ID or VITE_GOOGLE_AUTH_PROXY');
@@ -36,7 +39,7 @@ export function signInWithGoogle(appName = 'HaulRate NYC') {
     if (event.data?.type !== 'google-auth-success') return;
     window.removeEventListener('message', handler);
     const { access_token, refresh_token } = event.data;
-    const { error } = await supabase.auth.setSession({ access_token, refresh_token });
+    const { error } = await client.auth.setSession({ access_token, refresh_token });
     if (error) console.error('[google-auth] setSession failed:', error.message);
   };
   window.addEventListener('message', handler);
@@ -44,7 +47,7 @@ export function signInWithGoogle(appName = 'HaulRate NYC') {
 
 export async function handleGoogleRedirect() {
   const fragment = new URLSearchParams(window.location.hash.slice(1));
-  if (!fragment.has('google_auth_popup')) return;
+  if (!supabase || !fragment.has('google_auth_popup')) return;
   const { data, error } = await supabase.auth.getSession();
   if (error || !data.session) {
     console.error('[google-auth] redirect sign-in failed:', error?.message);
