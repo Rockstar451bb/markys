@@ -1,0 +1,28 @@
+
+*{box-sizing:border-box}body{margin:0;background:#08090c;color:#fbfaf7;font-family:Inter,system-ui,sans-serif;line-height:1.55}
+a{color:inherit}.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid #ffffff1a;padding:18px 0;display:flex;justify-content:space-between;align-items:center}
+.brand{font-weight:800;letter-spacing:.06em;font-size:14px}.brand span{color:#ffc400}
+nav a{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:#c9d0da;margin-left:18px}
+.hero{padding:64px 0 48px}.tag{display:inline-block;border:1px solid #ffffff33;border-radius:999px;padding:6px 14px;font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#ffc400}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.95;letter-spacing:-.01em;margin:18px 0 0}
+h1{font-size:clamp(42px,8vw,72px)}h1 em{font-style:normal;color:#ffc400}h2{font-size:clamp(28px,4.6vw,40px);color:#08090c}
+p{margin:16px 0 0;color:#c9d0da;max-width:640px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:16px 26px;border-radius:6px;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+.btn-main{background:#ffc400;color:#08090c}.btn-ghost{border:1px solid #ffffff40;color:#fbfaf7}
+.trust{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#7c8797}
+.trust b{color:#1fcf9b;font-weight:700}
+.light{background:#f3f1ea;color:#0e1116;padding:56px 0}
+.light p,.light li{color:#39424f}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:26px}
+.card{background:#fff;border:1px solid #0e11161a;border-radius:10px;padding:20px}
+.card h3{margin:0;font-size:17px;color:#0e1116}.card p{margin-top:8px;font-size:14px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #0e11161a;border-radius:10px;overflow:hidden;margin-top:24px;font-size:14px}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid #0e111612}th{background:#08090c;color:#fbfaf7;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+td b{font-size:16px;color:#0e1116}.note{font-size:12px;color:#7c8797;margin-top:12px}
+.faq{background:#fff;border:1px solid #0e11161a;border-radius:10px;padding:20px;margin-top:12px}
+.faq h3{margin:0;font-size:16px;color:#0e1116}.faq p{font-size:14px;margin-top:8px}
+.contact{padding:48px 0}.contact a.phone{color:#ffc400;font-weight:700;text-decoration:none}
+footer{border-top:1px solid #ffffff1a;padding:24px 0;font-size:12px;color:#7c8797}
+footer a{color:#c9d0da}
